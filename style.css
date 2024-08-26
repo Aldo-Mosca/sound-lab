@@ -1,11 +1,11 @@
 * {
-    margin: 0;
+    margin: 10;
     padding: 0;
     box-sizing: border-box;
-    font-family: "Trebuchet MS", Verdana, sans-serif;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     background-color: black;
-    h1, h2, body, p {
-        color:  hsl(53, 100%, 95%);
+    h1, h2, body, p, title {
+        color:  hsla(136, 94%, 45%, 0.841);
     }
 }
 body {
