@@ -22,15 +22,18 @@ function main() {
             }
         }
         draw(context, volume) {
-            context.strokeStyle = 'hsl(30,50%, 10%)';
+            let hue = 30;
+            context.strokeStyle = 'hsl(' + hue * this.y + ',50%,' +  this.y * 0.08 + '%)';
             context.save();
             context.translate(0, 0);
             context.rotate(this.index * 0.03);
-            context.scale(1 + volume * 0.2, 1 + volume * 0.2);
+            context.scale(1 + volume * 0.7, 1 + volume * 0.7);
             // lines radiating out
+            //context.moveTo(this.x, this.y);
+            //context.lineTo(this.y, this.height);
+            // Bezier curves
             context.beginPath();
-            context.moveTo(this.x, this.y);
-            context.lineTo(this.y, this.height);
+            context.bezierCurveTo(80,80, this.height, this.height*0.3, this.x, this.y * 1.02);
             context.stroke();
 
             // circles or rectangles at the end of each line above...
