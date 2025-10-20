@@ -23,10 +23,10 @@ function main() {
         }
         draw(context, volume) {
             let hue = 30;
-            context.strokeStyle = 'hsl(' + hue * this.y + ',50%,' +  this.y * 0.08 + '%)';
+            context.strokeStyle = 'hsl(' + hue * this.y + ',50%,' +  this.y * 0.05 + '%)';
             context.save();
             context.translate(0, 0);
-            context.rotate(this.index * 0.3);
+            context.rotate(this.index * 0.9);
             context.scale(1 + volume * 0.7, 1 + volume * 0.7);
             // lines radiating out
             //context.moveTo(this.x, this.y);

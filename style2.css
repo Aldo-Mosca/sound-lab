@@ -1,20 +1,20 @@
 * {
     margin: 0;
-    padding: 0;
+    padding: 5;
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     color: rgb(97, 207, 50);
     box-sizing: border-box;
 }
 #container {
     background: black;
-    position: absolute;
+    position: relative;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
 }
 #canvas {
-    position: absolute;
+    position: relative;
     background: rgb(54, 66, 98)
     top: 0;
     left: 0;
@@ -28,7 +28,7 @@
     display: block;
 }
 #fileupload {
-    position: absolute;
+    position: relative;
     top: 150px;
     left: 20px;
     color: white;
@@ -36,3 +36,34 @@
     size: 1in;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+
+/* Parent grid container */
+.visualizers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsive grid */
+    gap: 1rem; /* Space between visualizers */
+    padding: 1rem;
+    width: 100%;
+    min-height: 100vh;
+    background: #000;
+  }
+  
+  /* Individual visualizer container */
+  .visualizer-container {
+    position: relative; /* Creates positioning context for canvas */
+    aspect-ratio: square; /* Maintain consistent proportions */
+    background: #111;
+    border-radius: 5px;
+    overflow: clip; /* Keep canvas within bounds */
+  }
+  
+  /* Canvas for each visualizer */
+  .visualizer-canvas {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgb(54, 66, 98);
+    filter: blur(20px) contrast(40);
+  }

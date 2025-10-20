@@ -7,12 +7,34 @@
     </script>
     </head>
     <body>
-        <div id="container">
-            <h1>Welcome to the visualizer lab 🧪</h1>
-            <canvas id="canvas1"></canvas>
-            <audio id="audio1" controls></audio>
-            <input type="file" id="fileupload" accept="audio/*" />
-        </div>
-        <script src="sound-lab2.js"></script>
+        <!--- 
+            <div id="container" padding>
+                <h1>Welcome to the visualizer lab 🧪</h1>
+                <canvas id="canvas1"></canvas>
+                <audio id="audio1" controls></audio>
+                <input type="file" id="fileupload" accept="audio/*" />
+            </div>
+        <script src="sound-lab2.js"></script> --->
+        <div class="visualizers-grid">
+            <div class="visualizer-container">
+              <script src="microphone.js"></script>
+              <script src="visualizer.js"></script>
+          
+              <h1>Welcome to the microphone lab 🎤</h1>
+              <canvas class="visualizer-canvas" id="mycanvas"></canvas>
+                <!-- <canvas id="mycanvas"></canvas> -->
+
+            <!-- <script src="sound-lab.js"></script> -->
+            </div>
+            <div class="visualizer-container">
+              <canvas class="visualizer-canvas" id="visualizer2"></canvas>
+              <script src="sound-lab2.js"></script>
+            </div>
+            <div class="visualizer-container">
+              <canvas class="visualizer-canvas" id="visualizer3"></canvas>
+              <script src="visualizer.js"></script>
+            </div>
+            <!-- Add more visualizer containers as needed -->
+          </div>
     </body>
 </html>
